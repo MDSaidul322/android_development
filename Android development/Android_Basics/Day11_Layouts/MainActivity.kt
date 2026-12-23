@@ -239,3 +239,23 @@ fun StudentDashboard() {
         }
     }
 }
+
+
+//Add Box 
+// Task 03 — Box Practice
+
+    Box(
+        modifier = Modifier
+            .fillMaxWidth()
+            .height(120.dp)
+            .background(Color.LightGray)
+    ){
+        Text(
+            text = "C++",
+            modifier = Modifier.align(Alignment.TopCenter)
+        )
+        Text(
+            text = "PYTHON",
+            modifier = Modifier.align(Alignment.BottomEnd)
+        )
+    }
